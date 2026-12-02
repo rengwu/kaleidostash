@@ -8,6 +8,8 @@ Kaleidostash is a native SwiftUI app that archives your X bookmarks, likes, and 
 
 <br clear="right">
 
+![Kaleidostash showing All Saves: a sidebar with Bookmarks, Likes, and boards beside a masonry grid of saved posts with images and videos](docs/screenshot.png)
+
 ## Install
 
 Unzip `Kaleidostash.zip`, move **Kaleidostash.app** into **Applications**, and open it. Requires macOS 26 or later on Apple Silicon or Intel.
